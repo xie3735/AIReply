@@ -72,8 +72,8 @@ A：当前只适配 8.0.80（`0x28005032`，arm64）。定位结果按 dex 指�
 ## 下载校验
 
 ```
-AIReply-2.0.4.apk  SHA-256:
-a7e60bcb486403d9c1199af31d2e2b38c9e5380aa226c6465fc7549075b5bb16
+AIReply-2.0.5.apk  SHA-256:
+de402f71d8cf5963e174f98e6aac405d2903d4096aa0cdba20f8f384cb05689e
 ```
 
 ## 更新记录
