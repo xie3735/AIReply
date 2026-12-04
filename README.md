@@ -36,11 +36,11 @@
 ## 安装
 
 1. 手机需 root 并安装 **LSPosed**（API 102 及以上）
-2. 安装本仓库 Release 里的 `AIReply-2.0.9.apk`（包名 `io.github.Fan.aireply`）
+2. 安装本仓库 Release 里的 `AIReply-2.0.10.apk`（包名 `io.github.xie3735.aireply`）
 3. LSPosed 里启用「AI回复」，**作用域只勾选 微信**
 4. 强制停止微信后重新打开
 
-> **从旧版升级**：2.0.9 按 LSPosed 官方仓库规范换了包名，无法覆盖安装。请先卸载旧版再装新版，然后重新勾选作用域、重填设置。
+> **从旧版升级**：2.0.10 按 LSPosed 官方仓库规范换了包名，无法覆盖安装。请先卸载旧版再装新版，然后重新勾选作用域、重填设置。
 
 ## 使用
 
@@ -74,8 +74,8 @@ A：当前只适配 8.0.80（`0x28005032`，arm64）。定位结果按 dex 指�
 ## 下载校验
 
 ```
-AIReply-2.0.9.apk  SHA-256:
-dcac21a47a24fc5c071aa4765678aec6d03ee7ee930ba05e721d9eae0c4dbe36
+AIReply-2.0.10.apk  SHA-256:
+7c390c60181e9620b688ca313005fd843f097646128c2876d12bfa4bf5c8ac71
 ```
 
 ## 更新记录
